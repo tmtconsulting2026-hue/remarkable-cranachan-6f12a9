@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paralel Machinery - Utilaje noi si second hand</title>
+    <meta
+      name="description"
+      content="Paralel Machinery - utilaje noi si second hand pentru constructii, industrie si logistica. Built for performance."
+    />
+    <meta name="theme-color" content="#020b12" />
+    <meta property="og:title" content="Paralel Machinery - Utilaje noi si second hand" />
+    <meta property="og:description" content="Built for performance. Utilaje noi si second hand cu oferta rapida." />
+    <meta property="og:image" content="assets/homepage-exact-mockup.png" />
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: #020b12;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        display: grid;
+        justify-items: center;
+      }
+
+      .exact-page {
+        width: min(100vw, 1024px);
+        aspect-ratio: 1024 / 1536;
+        position: relative;
+        overflow: hidden;
+        background: #020b12;
+      }
+
+      .exact-page img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: contain;
+        user-select: none;
+        pointer-events: none;
+      }
+
+      .hotspot,
+      .exact-control,
+      .exact-submit,
+      .exact-field,
+      .exact-check {
+        position: absolute;
+        z-index: 2;
+      }
+
+      .hotspot {
+        display: block;
+        border: 0;
+        border-radius: 4px;
+        background: transparent;
+        cursor: pointer;
+        text-indent: -9999px;
+        overflow: hidden;
+      }
+
+      .top-hotspot {
+        transition: background-color 120ms ease, box-shadow 120ms ease;
+      }
+
+      .top-hotspot:hover,
+      .top-hotspot:focus-visible {
+        background: rgba(0, 184, 176, 0.12);
+        box-shadow: inset 0 -2px 0 rgba(0, 229, 222, 0.95);
+      }
+
+      .exact-control,
+      .exact-field,
+      .exact-submit {
+        border: 0;
+        outline: 0;
+        color: transparent;
+        background: transparent;
+        appearance: none;
+        -webkit-appearance: none;
+      }
+
+      .exact-control,
+      .exact-field {
+        padding: 0 12px;
+        font-size: clamp(9px, 1.1vw, 12px);
+      }
+
+      .exact-field::placeholder {
+        color: transparent;
+      }
+
+      .exact-control:focus,
+      .exact-field:focus,
+      .exact-field:not(:placeholder-shown),
+      .exact-control.has-selection {
+        color: #f5fbff;
+        background: rgba(3, 17, 27, 0.88);
+        border: 1px solid rgba(0, 230, 222, 0.65);
+        border-radius: 4px;
+      }
+
+      .exact-control option {
+        color: #061019;
+        background: #ffffff;
+      }
+
+      textarea.exact-field {
+        resize: none;
+        padding-top: 8px;
+      }
+
+      .exact-submit {
+        cursor: pointer;
+      }
+
+      .exact-check {
+        opacity: 1;
+        margin: 0;
+        cursor: pointer;
+        accent-color: #00d6cf;
+      }
+
+      .exact-consent-hitbox {
+        position: absolute;
+        z-index: 3;
+        display: block;
+        background: transparent;
+        cursor: pointer;
+        text-indent: -9999px;
+        overflow: hidden;
+      }
+
+      .phone-cover {
+        position: absolute;
+        z-index: 5;
+        background: radial-gradient(circle at 50% 50%, #071018 0%, #050d14 58%, rgba(5, 13, 20, 0.96) 100%);
+        pointer-events: none;
+      }
+
+      .sr-only {
+        width: 1px;
+        height: 1px;
+        position: absolute;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+      }
+
+      .about-modal {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        display: none;
+        place-items: center;
+        padding: 24px;
+        background: rgba(0, 0, 0, 0.72);
+      }
+
+      .about-modal.is-open {
+        display: grid;
+      }
+
+      .about-card {
+        width: min(720px, 92vw);
+        padding: 28px;
+        border: 1px solid rgba(0, 211, 204, 0.75);
+        border-radius: 8px;
+        background: linear-gradient(145deg, rgba(4, 24, 36, 0.98), rgba(1, 12, 19, 0.98));
+        color: #f4fbff;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      .about-card h2 {
+        margin: 0 0 14px;
+        color: #00d6cf;
+        font-size: 26px;
+        text-transform: uppercase;
+      }
+
+      .about-card p {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.65;
+      }
+
+      .about-card button {
+        margin-top: 22px;
+        min-height: 42px;
+        padding: 0 22px;
+        border: 0;
+        border-radius: 5px;
+        background: #ffc107;
+        color: #050b10;
+        font-weight: 800;
+        cursor: pointer;
+      }
+
+      @media (max-width: 700px) {
+        .exact-page {
+          width: 100vw;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="exact-page" aria-label="Paralel Machinery">
+      <img src="assets/homepage-exact-mockup.png" alt="Paralel Machinery - Built for performance" width="1024" height="1536" />
+
+      <a class="hotspot top-hotspot" style="left: 2.9%; top: 0.9%; width: 17.7%; height: 3.5%" href="index.html">Paralel Machinery</a>
+      <a class="hotspot top-hotspot" style="left: 27.6%; top: 1.4%; width: 5.6%; height: 3.0%" href="index.html">Acasa</a>
+      <a class="hotspot top-hotspot" style="left: 34.4%; top: 1.4%; width: 8.8%; height: 3.0%" href="utilaje.html?stare=nou">Utilaje noi</a>
+      <a class="hotspot top-hotspot" style="left: 44.4%; top: 1.4%; width: 15.0%; height: 3.0%" href="utilaje.html?stare=second-hand">Utilaje second hand</a>
+      <a class="hotspot top-hotspot" style="left: 60.0%; top: 1.4%; width: 6.8%; height: 3.0%" href="finantare.html">Leasing</a>
+      <button class="hotspot top-hotspot" type="button" data-about-open style="left: 67.5%; top: 1.4%; width: 8.8%; height: 3.0%">Despre noi</button>
+      <a class="hotspot top-hotspot" style="left: 76.6%; top: 1.4%; width: 6.7%; height: 3.0%" href="contact.html">Contact</a>
+      <a class="hotspot top-hotspot" style="left: 83.8%; top: 1.5%; width: 11.3%; height: 2.5%" href="#cerere-oferta">Cerere oferta</a>
+      <span class="phone-cover" aria-hidden="true" style="left: 96.35%; top: 1.35%; width: 3.25%; height: 2.45%"></span>
+
+      <form class="exact-search" data-exact-search>
+        <label class="sr-only" for="exactCategory">Categorie</label>
+        <select class="exact-control" id="exactCategory" name="categorie" style="left: 3.5%; top: 46.9%; width: 16.0%; height: 2.95%">
+        </select>
+        <label class="sr-only" for="exactBrand">Marca</label>
+        <select class="exact-control" id="exactBrand" name="marca" style="left: 20.2%; top: 46.9%; width: 15.8%; height: 2.95%">
+        </select>
+        <label class="sr-only" for="exactModel">Model</label>
+        <select class="exact-control" id="exactModel" name="model" style="left: 36.7%; top: 46.9%; width: 15.7%; height: 2.95%">
+        </select>
+        <label class="sr-only" for="exactYear">An fabricatie</label>
+        <select class="exact-control" id="exactYear" name="an" style="left: 53.2%; top: 46.9%; width: 15.1%; height: 2.95%">
+        </select>
+        <label class="sr-only" for="exactPrice">Pret</label>
+        <select class="exact-control" id="exactPrice" name="pret" style="left: 69.1%; top: 46.9%; width: 14.6%; height: 2.95%">
+        </select>
+        <button class="exact-submit" type="submit" aria-label="Cauta utilaje" style="left: 84.8%; top: 46.9%; width: 11.6%; height: 2.95%"></button>
+      </form>
+
+      <a class="hotspot" style="left: 3.5%; top: 51.0%; width: 13.0%; height: 14.9%" href="utilaje.html?categorie=excavatoare">Excavatoare</a>
+      <a class="hotspot" style="left: 17.0%; top: 51.0%; width: 13.0%; height: 14.9%" href="utilaje.html?cauta=incarcatoare">Incarcatoare frontale</a>
+      <a class="hotspot" style="left: 30.6%; top: 51.0%; width: 13.0%; height: 14.9%" href="utilaje.html?categorie=mini-excavatoare">Mini excavatoare</a>
+      <a class="hotspot" style="left: 44.3%; top: 51.0%; width: 13.0%; height: 14.9%" href="utilaje.html?cauta=stivuitoare">Stivuitoare</a>
+      <a class="hotspot" style="left: 58.1%; top: 51.0%; width: 13.0%; height: 14.9%" href="utilaje.html?cauta=macarale">Macarale</a>
+      <a class="hotspot" style="left: 71.8%; top: 51.0%; width: 13.0%; height: 14.9%" href="utilaje.html?cauta=compactoare">Compactoare</a>
+      <a class="hotspot" style="left: 85.6%; top: 51.0%; width: 10.8%; height: 14.9%" href="utilaje.html">Toate categoriile</a>
+
+      <form
+        id="cerere-oferta"
+        class="exact-offer"
+        name="cerere-oferta"
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        novalidate
+      >
+        <input type="hidden" name="form-name" value="cerere-oferta" />
+        <input class="sr-only" name="bot-field" tabindex="-1" autocomplete="off" />
+        <input class="exact-field" name="name" required placeholder="Nume complet" style="left: 31.8%; top: 69.0%; width: 30.6%; height: 2.25%" />
+        <input class="exact-field" name="company" placeholder="Companie" style="left: 63.7%; top: 69.0%; width: 32.8%; height: 2.25%" />
+        <input class="exact-field" name="phone" required placeholder="Telefon" style="left: 31.8%; top: 72.1%; width: 30.6%; height: 2.25%" />
+        <input class="exact-field" name="email" type="email" required placeholder="Email" style="left: 63.7%; top: 72.1%; width: 32.8%; height: 2.25%" />
+        <select class="exact-control" name="country" style="left: 31.8%; top: 75.1%; width: 64.7%; height: 3.05%">
+          <option value="">Selecteaza tara</option>
+          <option>Romania</option>
+          <option>Republica Moldova</option>
+          <option>Bulgaria</option>
+          <option>Ungaria</option>
+          <option>Spania</option>
+          <option>Alta tara UE</option>
+        </select>
+        <select class="exact-control" id="offerCategory" name="machine_type" style="left: 31.8%; top: 78.9%; width: 30.6%; height: 3.05%">
+          <option value="">Selecteaza categoria</option>
+        </select>
+        <select class="exact-control" id="offerModel" name="model" style="left: 63.7%; top: 78.9%; width: 32.8%; height: 3.05%">
+          <option value="">Selecteaza marca si modelul</option>
+        </select>
+        <select class="exact-control" id="offerYear" name="year" style="left: 31.8%; top: 82.7%; width: 30.6%; height: 3.05%">
+          <option value="">Selecteaza anul</option>
+        </select>
+        <input class="exact-field" name="budget" inputmode="numeric" placeholder="Buget estimativ" style="left: 63.7%; top: 82.7%; width: 32.8%; height: 3.05%" />
+        <textarea class="exact-field" name="message" placeholder="Mesaj / Cerinte specifice" style="left: 31.8%; top: 86.4%; width: 64.7%; height: 4.8%"></textarea>
+        <input class="exact-check" id="exactConsent" name="consent" type="checkbox" required style="left: 32.0%; top: 92.55%; width: 1.5%; height: 1.0%" />
+        <label class="exact-consent-hitbox" for="exactConsent" style="left: 31.8%; top: 92.15%; width: 64.7%; height: 1.8%">Sunt de acord cu prelucrarea datelor cu caracter personal.</label>
+        <button class="exact-submit" type="button" aria-label="Trimite cererea" onclick="return submitExactOfferFromButton(event)" style="left: 31.8%; top: 94.25%; width: 64.7%; height: 3.8%"></button>
+      </form>
+    </main>
+
+    <div class="about-modal" data-about-modal role="dialog" aria-modal="true" aria-labelledby="aboutTitle">
+      <div class="about-card">
+        <h2 id="aboutTitle">Despre Paralel Machinery</h2>
+        <p>
+          Firma Paralel Machinery SRL, cu sediul in Cluj-Napoca, are o experienta de peste 20 ani in domeniul
+          vanzarii utilajelor de constructii. Va punem la dispozitie o gama larga de utilaje de constructii
+          facute la comanda sau disponibile in stockul nostru extern prin partenerii nostri din China, India si
+          Vietnam. Suntem aici sa aducem ceva diferit pe piata europeana: flexibilitate si transparenta.
+        </p>
+        <button type="button" data-about-close>Inchide</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+      var catalog = window.PARALEL_CATALOG || { categories: [], products: [] };
+      var exactCategories = catalog.categories.map(function (category) {
+        return [category.id, category.name];
+      });
+
+      var exactProducts = catalog.products.map(function (item) {
+        return {
+          slug: item.slug,
+          categorie: item.category,
+          marca: item.brand,
+          model: item.model,
+          label: item.brand + " " + item.model,
+          an: item.year,
+          pret: item.price
+        };
+      });
+
+      function fillSelect(select, defaultLabel, entries) {
+        select.innerHTML = '<option value="toate">' + defaultLabel + "</option>" + entries
+          .map(function (entry) {
+            return '<option value="' + entry[0] + '">' + entry[1] + "</option>";
+          })
+          .join("");
+        markSelectState(select);
+      }
+
+      function fillOfferSelect(select, defaultLabel, entries) {
+        select.innerHTML = '<option value="">' + defaultLabel + "</option>" + entries
+          .map(function (entry) {
+            return '<option value="' + entry[0] + '">' + entry[1] + "</option>";
+          })
+          .join("");
+        markSelectState(select);
+      }
+
+      function markSelectState(select) {
+        select.classList.toggle("has-selection", Boolean(select.value && select.value !== "toate"));
+      }
+
+      function markAllExactSelects() {
+        document.querySelectorAll(".exact-control").forEach(markSelectState);
+      }
+
+      function uniqueEntries(rows, key) {
+        return Array.from(new Set(rows.map(function (item) { return item[key]; })))
+          .filter(Boolean)
+          .sort()
+          .map(function (value) { return [value, value]; });
+      }
+
+      function uniqueYearEntries(rows) {
+        return Array.from(new Set(rows.map(function (item) { return item.an; })))
+          .filter(Boolean)
+          .sort(function (a, b) { return b - a; })
+          .map(function (value) { return [String(value), String(value)]; });
+      }
+
+      function updateExactSearchOptions(changed) {
+        var category = document.getElementById("exactCategory").value;
+        var brandSelect = document.getElementById("exactBrand");
+        var modelSelect = document.getElementById("exactModel");
+        var yearSelect = document.getElementById("exactYear");
+        var brand = changed === "category" ? "toate" : brandSelect.value;
+        var previousYear = yearSelect.value;
+        var categoryRows = exactProducts.filter(function (item) {
+          return category === "toate" || item.categorie === category;
+        });
+
+        fillSelect(brandSelect, "Toate marcile", uniqueEntries(categoryRows, "marca"));
+        brandSelect.value = Array.from(brandSelect.options).some(function (option) { return option.value === brand; }) ? brand : "toate";
+
+        var modelRows = categoryRows.filter(function (item) {
+          return brandSelect.value === "toate" || item.marca === brandSelect.value;
+        });
+        var currentModel = changed === "category" || changed === "brand" ? "toate" : modelSelect.value;
+        fillSelect(modelSelect, "Toate modelele", uniqueEntries(modelRows, "model"));
+        modelSelect.value = Array.from(modelSelect.options).some(function (option) { return option.value === currentModel; }) ? currentModel : "toate";
+
+        var yearRows = modelRows.filter(function (item) {
+          return modelSelect.value === "toate" || item.model === modelSelect.value;
+        });
+        fillSelect(yearSelect, "Toate", uniqueYearEntries(yearRows));
+        yearSelect.value = Array.from(yearSelect.options).some(function (option) { return option.value === previousYear; }) ? previousYear : "toate";
+        markAllExactSelects();
+      }
+
+      function updateExactOfferOptions(changed) {
+        var categorySelect = document.getElementById("offerCategory");
+        var modelSelect = document.getElementById("offerModel");
+        var selectedCategory = categorySelect.value;
+        var previousModel = changed === "category" ? "" : modelSelect.value;
+        var rows = exactProducts.filter(function (item) {
+          return !selectedCategory || item.categorie === selectedCategory;
+        });
+        var models = rows
+          .map(function (item) {
+            return [item.label, item.label];
+          })
+          .sort(function (a, b) {
+            return a[1].localeCompare(b[1], "ro");
+          });
+
+        fillOfferSelect(modelSelect, "Selecteaza marca si modelul", models);
+        modelSelect.value = Array.from(modelSelect.options).some(function (option) { return option.value === previousModel; }) ? previousModel : "";
+        markAllExactSelects();
+      }
+
+      fillSelect(document.getElementById("exactCategory"), "Toate categoriile", exactCategories.filter(function (entry) { return entry[0] !== "toate"; }));
+      updateExactSearchOptions();
+      fillSelect(document.getElementById("exactPrice"), "Toate", [
+        ["50000", "30.000 - 50.000 EUR"],
+        ["100000", "30.000 - 100.000 EUR"],
+        ["150000", "30.000 - 150.000 EUR"],
+        ["200000", "30.000 - 200.000 EUR"],
+        ["999999", "Peste 200.000 EUR"]
+      ]);
+      fillOfferSelect(document.getElementById("offerCategory"), "Selecteaza categoria", exactCategories);
+      updateExactOfferOptions();
+      fillOfferSelect(
+        document.getElementById("offerYear"),
+        "Selecteaza anul",
+        Array.from({ length: new Date().getFullYear() - 2010 + 1 }, function (_, index) {
+          var year = new Date().getFullYear() - index;
+          return [String(year), String(year)];
+        })
+      );
+      markAllExactSelects();
+
+      document.getElementById("exactCategory").addEventListener("change", function () { updateExactSearchOptions("category"); });
+      document.getElementById("exactBrand").addEventListener("change", function () { updateExactSearchOptions("brand"); });
+      document.getElementById("exactModel").addEventListener("change", function () { updateExactSearchOptions("model"); });
+      document.getElementById("offerCategory").addEventListener("change", function () { updateExactOfferOptions("category"); });
+      document.querySelectorAll(".exact-control").forEach(function (select) {
+        select.addEventListener("change", function () { markSelectState(select); });
+      });
+
+      document.querySelector("[data-exact-search]").addEventListener("submit", function (event) {
+        event.preventDefault();
+        var params = new URLSearchParams();
+        [
+          ["exactCategory", "categorie"],
+          ["exactBrand", "marca"],
+          ["exactModel", "model"],
+          ["exactYear", "an"],
+          ["exactPrice", "pret"]
+        ].forEach(function (pair) {
+          var value = document.getElementById(pair[0]).value;
+          if (value && value !== "toate") params.set(pair[1], value);
+        });
+        params.set("pretMin", "30000");
+        window.location.href = params.toString() ? "utilaje.html?" + params.toString() : "utilaje.html";
+      });
+
+      function scrollToOfferForm() {
+        var page = document.querySelector(".exact-page");
+        if (!page) return;
+        var top = page.getBoundingClientRect().top + window.pageYOffset + page.offsetHeight * 0.665;
+        window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
+      }
+
+      document.querySelectorAll('a[href="#cerere-oferta"], a[href$="index.html#cerere-oferta"]').forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          var targetUrl = new URL(link.getAttribute("href"), window.location.href);
+          var currentPage = window.location.pathname.split("/").pop() || "index.html";
+          var targetPage = targetUrl.pathname.split("/").pop() || "index.html";
+          if (targetUrl.hash === "#cerere-oferta" && targetPage === currentPage) {
+            event.preventDefault();
+            if (history.replaceState) history.replaceState(null, "", "#cerere-oferta");
+            scrollToOfferForm();
+          }
+        });
+      });
+
+      if (window.location.hash === "#cerere-oferta") {
+        window.setTimeout(scrollToOfferForm, 100);
+      }
+
+      var aboutModal = document.querySelector("[data-about-modal]");
+      document.querySelectorAll("[data-about-open]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          aboutModal.classList.add("is-open");
+        });
+      });
+      document.querySelector("[data-about-close]").addEventListener("click", function () {
+        aboutModal.classList.remove("is-open");
+      });
+      aboutModal.addEventListener("click", function (event) {
+        if (event.target === aboutModal) aboutModal.classList.remove("is-open");
+      });
+      if (window.location.hash === "#despre-noi") {
+        aboutModal.classList.add("is-open");
+      }
+
+      var exactOfferForm = document.querySelector(".exact-offer");
+      var exactOfferSubmitting = false;
+
+      function focusOfferField(field) {
+        if (field && field.focus) field.focus({ preventScroll: true });
+      }
+
+      async function submitExactOffer(form) {
+        if (exactOfferSubmitting) return;
+        var nameField = form.elements["name"];
+        var phoneField = form.elements["phone"];
+        var emailField = form.elements["email"];
+        var consentField = form.elements["consent"];
+        var name = nameField.value.trim();
+        var phone = phoneField.value.trim();
+        var email = emailField.value.trim();
+
+        if (!name || !phone || !email) {
+          alert("Completeaza campurile obligatorii: nume complet, telefon si email.");
+          focusOfferField(!name ? nameField : !phone ? phoneField : emailField);
+          return;
+        }
+
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          alert("Te rog introdu o adresa de email valida.");
+          focusOfferField(emailField);
+          return;
+        }
+
+        if (!consentField.checked) {
+          alert("Te rog bifeaza acordul pentru prelucrarea datelor cu caracter personal.");
+          focusOfferField(consentField);
+          return;
+        }
+
+        exactOfferSubmitting = true;
+        try {
+          if (window.location.protocol !== "file:") {
+            await fetch("/", {
+              method: "POST",
+              headers: { "Content-Type": "application/x-www-form-urlencoded" },
+              body: new URLSearchParams(new FormData(form)).toString()
+            });
+          }
+          alert("Cererea ta a fost trimisa. Echipa Paralel Machinery te va contacta in cel mai scurt timp.");
+          form.reset();
+          markAllExactSelects();
+        } catch (error) {
+          alert("Cererea nu a putut fi trimisa automat. Te rugam sa ne contactezi telefonic sau pe WhatsApp la 0750877175.");
+        } finally {
+          exactOfferSubmitting = false;
+        }
+      }
+
+      exactOfferForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        submitExactOffer(this);
+      });
+
+      window.submitExactOfferFromButton = function (event) {
+        if (event) event.preventDefault();
+        submitExactOffer(exactOfferForm);
+        return false;
+      };
+
+      document.querySelector(".exact-offer .exact-submit").addEventListener("click", function (event) {
+        event.preventDefault();
+        submitExactOffer(exactOfferForm);
+      });
+    </script>
+  </body>
+</html>

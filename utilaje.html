@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Utilaje de constructii si stivuitoare | Paralel Machinery</title>
+    <meta
+      name="description"
+      content="Paralel Machinery - utilaje noi si second hand, cu filtrare rapida dupa categorie, marca, model, an, ore, pret si stare."
+    />
+    <meta name="theme-color" content="#071521" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="catalog-page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Paralel Machinery">
+        <img src="assets/paralel-machinery-logo.webp" alt="Paralel Machinery" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Deschide meniul" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navigare principala">
+        <a href="index.html">Acasa</a>
+        <a href="utilaje.html?stare=nou">Utilaje Noi</a>
+        <a href="utilaje.html?stare=second-hand">Utilaje second hand</a>
+        <a href="finantare.html">Leasing</a>
+        <a href="index.html#despre-noi">Despre noi</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-gold" href="index.html#cerere-oferta">CERERE OFERTA</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <p class="eyebrow">Utilaje</p>
+          <h1>Gaseste utilajul potrivit fara pasi inutili</h1>
+          <p>
+            Alege rapid dupa categorie, marca, model, an, ore, pret, stare si accesorii.
+            Dupa selectie poti cere oferta prin formular, telefon sau WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-teal" href="utilaje.html?stare=nou#utilaje">Utilaje Noi</a>
+            <a class="btn btn-dark" href="utilaje.html?stare=second-hand#utilaje">Utilaje second hand</a>
+            <a class="btn btn-gold" href="index.html#cerere-oferta">CERERE OFERTA</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="utilaje" class="section app-shell" aria-labelledby="utilaje-title">
+        <aside class="filters" aria-label="Filtre utilaje">
+          <p class="eyebrow">Filtrare rapida</p>
+          <h2 id="utilaje-title">Utilaje</h2>
+          <label>Categorie <select id="categoryFilter"></select></label>
+          <label>Marca <select id="brandFilter"></select></label>
+          <label>Model <select id="modelFilter"></select></label>
+          <label>An de fabricatie <select id="yearFilter"></select></label>
+          <label>Ore functionare <input id="maxHoursInput" type="number" min="0" step="100" placeholder="Maxim ore" /></label>
+          <label>
+            Pret
+            <input id="priceFilter" type="range" min="15000" max="450000" step="5000" value="450000" />
+            <output id="priceOutput">450.000 EUR</output>
+          </label>
+          <div class="price-inputs">
+            <label>Suma minima <input id="priceMinInput" type="number" min="0" step="1000" /></label>
+            <label>Suma maxima <input id="priceMaxInput" type="number" min="0" step="1000" /></label>
+          </div>
+          <label>
+            Stare utilaj
+            <select id="conditionFilter">
+              <option value="toate">Toate</option>
+              <option value="Nou">Nou</option>
+              <option value="Second Hand">Second Hand</option>
+            </select>
+          </label>
+          <label>Accesorii <select id="accessoryFilter"></select></label>
+          <label>Cauta <input id="searchInput" type="search" placeholder="Cauta utilaj..." /></label>
+          <button id="searchButton" class="btn btn-teal full" type="button">Cauta</button>
+          <a class="btn btn-gold full" href="index.html#cerere-oferta">CERERE OFERTA</a>
+        </aside>
+        <div class="product-area">
+          <div class="product-toolbar">
+            <div>
+              <p class="eyebrow">Rezultate</p>
+              <h3 id="resultsTitle">Toate utilajele</h3>
+            </div>
+          </div>
+          <div id="productGrid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section id="detalii" class="section product-detail" aria-labelledby="detailTitle" hidden>
+        <div class="detail-media">
+          <img src="assets/hero-machinery-yard.webp" alt="Utilaj selectat" />
+          <div id="detailThumbs" class="thumb-row"></div>
+        </div>
+        <div class="detail-info">
+          <p id="detailBadge" class="status-badge">In stoc</p>
+          <h2 id="detailTitle">Utilaj selectat</h2>
+          <p id="detailDescription"></p>
+          <div class="price-line">
+            <strong id="detailPrice">72.500 EUR</strong>
+            <span>+ TVA</span>
+          </div>
+          <dl id="specList" class="spec-list"></dl>
+          <div class="detail-actions">
+            <a class="btn btn-gold" href="index.html#cerere-oferta">Cere oferta</a>
+            <a class="btn btn-teal" href="https://wa.me/40750877175">WhatsApp</a>
+            <a class="btn btn-dark" href="tel:+40750877175">Suna acum</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/paralel-machinery-logo.webp" alt="Paralel Machinery" />
+      <p>Paralel Machinery - utilaje noi si second hand, cu oferta rapida.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
